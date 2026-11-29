@@ -1336,7 +1336,8 @@ ul, ol { list-style: none; padding: 0; }
   object-fit: contain;
   border-radius: 12px;
 }
-.cert-badge--ms {
+.cert-badge--ms,
+.cert-badge--ibm {
   object-fit: cover;
   border-radius: 10px;
 }
