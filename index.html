@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <link rel="stylesheet" href="styles.css?v=2026" />
+  <link rel="stylesheet" href="styles.css?v=parcours1" />
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -34,6 +34,7 @@
       </a>
 
       <nav class="nav-links" id="navLinks">
+        <a href="#parcours" data-i18n="nav.parcours">Parcours</a>
         <a href="#about" data-i18n="nav.about">À propos</a>
         <a href="#experience" data-i18n="nav.experience">Expérience</a>
         <a href="#projects" data-i18n="nav.projects">Projets</a>
@@ -98,16 +99,43 @@
               </div>
           </div>
 
-          <a href="#about" class="scroll-indicator" aria-label="Faire défiler" data-i18n-aria="hero.scroll">
+          <a href="#parcours" class="scroll-indicator" aria-label="Faire défiler" data-i18n-aria="hero.scroll">
               <span></span>
           </a>
+      </section>
+
+      <!-- ===== PARCOURS ===== -->
+      <section id="parcours" class="section">
+          <div class="container">
+              <div class="section-header reveal">
+                  <span class="section-num">01</span>
+                  <h2 data-i18n="parcours.title">Parcours</h2>
+                  <p class="section-sub" data-i18n="parcours.sub">Mon cheminement académique.</p>
+              </div>
+
+              <ol class="timeline">
+                  <li class="timeline-item reveal">
+                      <article class="timeline-card">
+                          <div class="timeline-logo-wrap">
+                              <img src="assets/logo-udes.png" alt="Université de Sherbrooke" class="timeline-logo timeline-logo--udes" width="128" height="34" loading="lazy" decoding="async" />
+                          </div>
+                          <div class="timeline-content">
+                              <p class="timeline-date" data-i18n="exp1.date">En cours</p>
+                              <h3 data-i18n="exp1.title">Baccalauréat en informatique</h3>
+                              <p class="timeline-org" data-i18n="exp1.org">Université de Sherbrooke, Québec</p>
+                              <p data-i18n="exp1.desc">Spécialisation en développement web. Cours principaux : programmation orientée objet, structures de données et algorithmes, bases de données.</p>
+                          </div>
+                      </article>
+                  </li>
+              </ol>
+          </div>
       </section>
 
       <!-- ===== ABOUT ===== -->
       <section id="about" class="section">
           <div class="container">
               <div class="section-header reveal">
-                  <span class="section-num">01</span>
+                  <span class="section-num">02</span>
                   <h2 data-i18n="about.title">Centre d'aide en informatique</h2>
                   <p class="section-sub" data-i18n="about.sub">Mon rôle de coordonnateur à l'Université de Sherbrooke.</p>
               </div>
@@ -151,25 +179,12 @@
       <section id="experience" class="section section-alt">
           <div class="container">
               <div class="section-header reveal">
-                  <span class="section-num">02</span>
-                  <h2 data-i18n="experience.title">Expérience et Parcours</h2>
-                  <p class="section-sub" data-i18n="experience.sub">Mes études, stages et engagements.</p>
+                  <span class="section-num">03</span>
+                  <h2 data-i18n="experience.title">Expérience</h2>
+                  <p class="section-sub" data-i18n="experience.sub">Mes stages et engagements.</p>
               </div>
 
               <ol class="timeline">
-                  <li class="timeline-item reveal">
-                      <article class="timeline-card">
-                          <div class="timeline-logo-wrap">
-                              <img src="assets/logo-udes.png" alt="Université de Sherbrooke" class="timeline-logo timeline-logo--udes" width="128" height="34" loading="lazy" decoding="async" />
-                          </div>
-                          <div class="timeline-content">
-                              <p class="timeline-date" data-i18n="exp1.date">En cours</p>
-                              <h3 data-i18n="exp1.title">Baccalauréat en informatique</h3>
-                              <p class="timeline-org" data-i18n="exp1.org">Université de Sherbrooke, Québec</p>
-                              <p data-i18n="exp1.desc">Spécialisation en développement web. Cours principaux : programmation orientée objet, structures de données et algorithmes, bases de données.</p>
-                          </div>
-                      </article>
-                  </li>
                   <li class="timeline-item reveal">
                       <article class="timeline-card">
                           <div class="timeline-logo-wrap">
@@ -220,7 +235,7 @@
       <section id="projects" class="section">
           <div class="container">
               <div class="section-header reveal">
-                  <span class="section-num">03</span>
+                  <span class="section-num">04</span>
                   <h2 data-i18n="projects.title">Projets</h2>
                   <p class="section-sub" data-i18n="projects.sub">Quelques réalisations qui illustrent ce que je sais faire.</p>
               </div>
@@ -272,7 +287,7 @@
       <section id="skills" class="section section-alt">
           <div class="container">
               <div class="section-header reveal">
-                  <span class="section-num">04</span>
+                  <span class="section-num">05</span>
                   <h2 data-i18n="skills.title">Compétences</h2>
                   <p class="section-sub" data-i18n="skills.sub">Outils et technologies que j'utilise au quotidien.</p>
               </div>
@@ -316,7 +331,7 @@
       <section id="certifications" class="section">
           <div class="container">
               <div class="section-header reveal">
-                  <span class="section-num">05</span>
+                  <span class="section-num">06</span>
                   <h2 data-i18n="certifications.title">Certifications</h2>
                   <p class="section-sub" data-i18n="certifications.sub">Badges vérifiables que j'ai obtenus en formation.</p>
               </div>
@@ -442,7 +457,7 @@
       <section id="contact" class="section contact">
           <div class="container contact-layout reveal">
               <div class="contact-copy">
-                  <span class="section-num">06</span>
+                  <span class="section-num">07</span>
                   <h2 data-i18n="contact.title">Me contacter</h2>
                   <p class="contact-lead" data-i18n="contact.sub">Une question, un projet ou une opportunité ? Écrivez-moi — je vous réponds dès que possible.</p>
                   <form class="contact-form" id="contactForm" novalidate>
@@ -486,6 +501,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2026" defer></script>
+  <script src="script.js?v=parcours1" defer></script>
 </body>
 </html>
