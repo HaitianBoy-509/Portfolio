@@ -1179,13 +1179,79 @@ ul, ol { list-style: none; padding: 0; }
   color: rgba(226, 232, 240, 0.88);
 }
 .project-play {
-  align-self: flex-start;
-  color: #ddd6fe;
-  font-weight: 650;
-  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px 16px 14px 14px;
+  border-radius: 12px;
   text-decoration: none;
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 52%, #9333ea 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 10px 28px rgba(79, 70, 229, 0.45),
+    0 0 0 1px rgba(139, 92, 246, 0.25) inset,
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition:
+    transform 0.28s var(--ease-out),
+    box-shadow 0.28s var(--ease),
+    border-color 0.28s var(--ease);
 }
-.project-play:hover { text-decoration: underline; }
+.project-play:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 16px 40px rgba(124, 58, 237, 0.55),
+    0 0 32px rgba(129, 140, 248, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+.project-play:active {
+  transform: translateY(-1px);
+}
+.project-play-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+.project-play-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+.project-play-label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.project-play-hint {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.3;
+}
+.project-play-arrow {
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  opacity: 0.9;
+  transition: transform 0.28s var(--ease-out);
+}
+.project-play:hover .project-play-arrow {
+  transform: translateX(4px);
+}
 [data-theme="dark"] .project-panel {
   border-color: rgba(167, 139, 250, 0.28);
   box-shadow: var(--shadow-md), 0 0 0 1px rgba(139, 92, 246, 0.08);

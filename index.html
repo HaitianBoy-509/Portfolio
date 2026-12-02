@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <link rel="stylesheet" href="styles.css?v=parcours3" />
+  <link rel="stylesheet" href="styles.css?v=projplay1" />
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -328,8 +328,18 @@
                               <a class="project-play"
                                  href="https://haitianboy-509.github.io/quartier-sainte-anne/"
                                  target="_blank"
-                                 rel="noopener noreferrer"
-                                 data-i18n="proj4.play">Jouer</a>
+                                 rel="noopener noreferrer">
+                                  <span class="project-play-icon" aria-hidden="true">
+                                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                          <path d="M8 5v14l11-7z"/>
+                                      </svg>
+                                  </span>
+                                  <span class="project-play-text">
+                                      <span class="project-play-label" data-i18n="proj4.play">Jouer</span>
+                                      <span class="project-play-hint" data-i18n="proj4.playHint">Lancer le jeu dans le navigateur</span>
+                                  </span>
+                                  <span class="project-play-arrow" aria-hidden="true">→</span>
+                              </a>
                           </div>
                       </article>
                   </li>
@@ -555,6 +565,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=parcours3" defer></script>
+  <script src="script.js?v=projplay1" defer></script>
 </body>
 </html>
