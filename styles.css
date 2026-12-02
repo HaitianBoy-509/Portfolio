@@ -1178,6 +1178,14 @@ ul, ol { list-style: none; padding: 0; }
   line-height: 1.65;
   color: rgba(226, 232, 240, 0.88);
 }
+.project-play {
+  align-self: flex-start;
+  color: #ddd6fe;
+  font-weight: 650;
+  font-size: 14px;
+  text-decoration: none;
+}
+.project-play:hover { text-decoration: underline; }
 [data-theme="dark"] .project-panel {
   border-color: rgba(167, 139, 250, 0.28);
   box-shadow: var(--shadow-md), 0 0 0 1px rgba(139, 92, 246, 0.08);
